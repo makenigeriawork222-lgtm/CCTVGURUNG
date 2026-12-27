@@ -1,6 +1,4 @@
 
-
-# CCTVGURUNG There is a new election coming up in Nigeria come January 2027 for the presidency.  I want to be able to present a working model of a software to the incoming Administration on how to secure Nigeria. Whether it is Tinubu, Atiku or Obi  Nigeria must be secured at all costs . 
 Let me make it clear that the all administration that have governed us have
  no clue when it comes to security.  Their solution is to make small, medium and large organizations have compulsory CCTV across Nigeria.  These cameras are dummy cameras. 
 with CCTV Aegis protocol,  My plant is to prevent crime before it happens
