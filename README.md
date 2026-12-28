@@ -1,6 +1,10 @@
-https://www.youtube.com/@CCTVGuruNG
-All administrations that have governed the world have time and again have zero clue when it comes to security. For example in Nigeria When banditoryb got out of hand, their solution is to make small, medium and large organizations have compulsory CCTV across Nigeria. Apart from these cameras being  dummy,thives can spy on you just like they are the targets. 
-My plant is to prevent crime before it happens
- I am planning to use Aegis eye CCTV Cybersecurity protocol where the criminals will be caught before he or she commit the crime. I am looking for researchers, engineers, students, scientist, architect, that are in want to learn how get a real life experience volunteering.
-What is in for you? Feel good that you have contribucted making the world safer. You resume will thank you. You will be access to buy my books and masterclas at close to nothing that I have used all my life to put together.  You will be trained as a content provider, if there is a book in you, I will turn you from a dream into reality. If you have any question, do not hesitate to let me know. DM at my whatsApp Nigeria 234 703 362 7881 
 
+Governments worldwide consistently fail at proactive security. In Nigeria, for example, the response to rising banditry was mandating CCTV for businesses. Yet most of these cameras are either non-functional or vulnerable to hackers—allowing criminals to spy on the very people they target.
+My plan is to stop crime before it happens using the Aegis Eye CCTV Cybersecurity Protocol, a system designed to detect and apprehend criminals before they strike.
+I am looking for passionate researchers, engineers, students, scientists, and architects who want hands-on, real-world experience by volunteering on this project.
+What’s in it for you?
+• Make an impact: Contribute directly to making our communities safer.
+• Boost your resume: Gain practical, real-life project experience.
+• Exclusive resources: Get near-free access to my lifetime collection of books and masterclasses.
+• Content & publishing mentorship: Receive training as a content creator, plus guidance to turn your own book ideas into reality.
+Have questions or want to join? Send me a message on WhatsApp at +234 703 362 7881.
