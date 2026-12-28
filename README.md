@@ -1,4 +1,4 @@
-
+https://www.youtube.com/@CCTVGuruNG
 All administrations that have governed the world have time and again have zero clue when it comes to security. For example in Nigeria When banditoryb got out of hand, their solution is to make small, medium and large organizations have compulsory CCTV across Nigeria. Apart from these cameras being  dummy,thives can spy on you just like they are the targets. 
 My plant is to prevent crime before it happens
  I am planning to use Aegis eye CCTV Cybersecurity protocol where the criminals will be caught before he or she commit the crime. I am looking for researchers, engineers, students, scientist, architect, that are in want to learn how get a real life experience volunteering.
